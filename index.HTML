@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طرح پیشنهادی همکاری استراتژیک | مسعود نوشین‌فر</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700;800&display=swap');
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: #111827; /* Dark background */
+            color: #e5e7eb; /* Light text */
+            overflow-x: hidden;
+        }
+        #particle-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+        }
+        .content-container {
+            position: relative;
+            z-index: 1;
+        }
+        .content-card {
+            background-color: rgba(31, 41, 55, 0.75); /* Semi-transparent dark card */
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%; /* Ensure cards have same height in a grid row */
+        }
+        .content-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+        }
+        .header-glow {
+            text-shadow: 0 0 12px rgba(59, 130, 246, 0.8), 0 0 22px rgba(59, 130, 246, 0.6);
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            right: 23px;
+            width: 2px;
+            background-color: rgba(59, 130, 246, 0.3);
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            top: 12px;
+            right: 15px;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background-color: #111827;
+            border: 2px solid #3b82f6;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <canvas id="particle-canvas"></canvas>
+
+    <div class="content-container container mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28">
+        
+        <header class="text-center mb-16">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-5 header-glow">یک پیشنهاد همکاری برای ساختن آینده، نه فقط یک شغل</h1>
+            <p class="text-2xl md:text-3xl text-gray-300 font-light">مسعود نوشین‌فر</p>
+        </header>
+
+        <div class="max-w-4xl mx-auto mb-20">
+            <div class="content-card rounded-2xl p-8 text-center shadow-xl">
+                <p class="text-lg leading-relaxed text-gray-300">
+                    با احترام. این یک نامه درخواست کار نیست؛ بلکه یک طرح تجاری برای یک همکاری دوجانبه است. من برای کارآموزی اینجا نیستم، من برای **ساختن** آمده‌ام. این طرح شاید با مدل سنتی شما متفاوت باشد، اما باور دارم مسیری است که می‌تواند آینده هر دوی ما را متحول کند. این یک گفتگوی صادقانه برای یک شراکت بلندمدت است.
+                </p>
+            </div>
+        </div>
+        
+        <!-- Values Section -->
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-white">ارزش‌هایی که من به همراه می‌آورم</h2>
+            <div class="w-24 h-1 bg-blue-500 mx-auto mt-4 rounded-full"></div>
+        </div>
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
+            
+            <div class="content-card rounded-2xl p-6 text-center flex flex-col items-center">
+                <i class="fas fa-brain text-4xl text-blue-400 mb-4"></i>
+                <h3 class="text-xl font-bold text-white mb-2">تسلط بر هوش مصنوعی و فناوری روز</h3>
+                <p class="text-gray-400 text-sm leading-6">توانایی استفاده از هوش مصنوعی برای تحلیل بازار، ساخت ارائه‌های تاثیرگذار، و بهینه‌سازی ارتباطات جهت پیشبرد سریع‌تر اهداف تجاری.</p>
+            </div>
+            <div class="content-card rounded-2xl p-6 text-center flex flex-col items-center">
+                <i class="fas fa-users text-4xl text-blue-400 mb-4"></i>
+                <h3 class="text-xl font-bold text-white mb-2">هوش هیجانی و مهارت‌های اجتماعی</h3>
+                <p class="text-gray-400 text-sm leading-6">توانایی برقراری ارتباط موثر، درک نیازهای طرف مقابل و تاثیرگذاری مثبت برای ساخت روابط تجاری پایدار و موفق.</p>
+            </div>
+            <div class="content-card rounded-2xl p-6 text-center flex flex-col items-center">
+                <i class="fas fa-handshake-angle text-4xl text-blue-400 mb-4"></i>
+                <h3 class="text-xl font-bold text-white mb-2">تعهد، صداقت و رازداری</h3>
+                <p class="text-gray-400 text-sm leading-6">نگاه من به این همکاری، ساختن یک رابطه کاری مبتنی بر اعتماد متقابل است. اسرار کاری شما نزد من کاملاً محفوظ خواهد ماند.</p>
+            </div>
+            <div class="content-card rounded-2xl p-6 text-center flex flex-col items-center">
+                <i class="fas fa-bolt text-4xl text-blue-400 mb-4"></i>
+                <h3 class="text-xl font-bold text-white mb-2">انرژی جوانی و قدرت یادگیری سریع</h3>
+                <p class="text-gray-400 text-sm leading-6">آمادگی کامل برای ورود به دنیای پیچیده تجارت، یادگیری سریع مفاهیم و اجرای دقیق وظایف با تمام انرژی برای دستیابی به نتایج.</p>
+            </div>
+            <div class="content-card rounded-2xl p-6 text-center flex flex-col items-center">
+                <i class="fas fa-ship text-4xl text-blue-400 mb-4"></i>
+                <h3 class="text-xl font-bold text-white mb-2">آشنایی با امور گمرکی</h3>
+                <p class="text-gray-400 text-sm leading-6">سابقه کار در گمرک به من یک دید عملیاتی از فرآیندهای لجستیک و ترخیص کالا داده که در پیش‌بینی و حل مشکلات احتمالی مفید است.</p>
+            </div>
+             <div class="content-card rounded-2xl p-6 text-center flex flex-col items-center">
+                <i class="fas fa-lightbulb text-4xl text-blue-400 mb-4"></i>
+                <h3 class="text-xl font-bold text-white mb-2">تفکر استراتژیک و حل مسئله</h3>
+                <p class="text-gray-400 text-sm leading-6">توانایی نگاه کلان به مسائل، برنامه‌ریزی بلندمدت و ارائه راه‌حل‌های خلاقانه برای چالش‌های پیش‌بینی نشده در مسیر کار.</p>
+            </div>
+        </div>
+
+
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold text-white">نقشه راه پیشنهادی ما</h2>
+            <div class="w-24 h-1 bg-blue-500 mx-auto mt-4 rounded-full"></div>
+        </div>
+
+        <!-- Timeline Section -->
+        <div class="max-w-3xl mx-auto relative timeline">
+
+            <!-- Phase 1 -->
+            <div class="timeline-item mb-12 pr-12 relative">
+                <div class="content-card rounded-xl p-6">
+                    <span class="text-xs font-bold uppercase text-blue-400">فاز اول: بنیان‌گذاری و اثبات ارزش (ماه ۱ تا ۶)</span>
+                    <h3 class="text-2xl font-bold text-white mt-2 mb-3">سرمایه‌گذاری روی تمرکز و رشد متقابل</h3>
+                    <p class="text-gray-400 mb-4">
+                        من با تمام توان وارد میدان می‌شوم تا کسب‌وکار شما را از درون یاد بگیرم و همزمان، با ابزارهای مدرن، فرآیندهای موجود را بهینه کنم. از تحلیل بازار تا آماده‌سازی اسناد و ارتباط با مشتریان.
+                    </p>
+                    <div class="bg-gray-800 border border-gray-700 rounded-lg p-4">
+                        <h4 class="font-semibold text-white">خواسته من برای این فاز (یک پیشنهاد منصفانه برای شروع):</h4>
+                        <p class="text-gray-300 text-md mt-2">
+                            - **ماه ۱ تا ۳:** حقوق پایه ماهانه **۸,۵۰۰ درهم** برای تمرکز کامل و پوشش هزینه‌های ضروری.
+                        </p>
+                        <p class="text-gray-300 text-md mt-2">
+                            - **ماه ۴ تا ۶:** پس از ارزیابی مثبت، ساختار به یک مدل مبتنی بر عملکرد تغییر می‌کند: حقوق پایه ثابت به همراه یک کمیسیون حداقلی، به طوری که **مجموع دریافتی ماهانه (حقوق + کمیسیون) به سقف ۱۰,۰۰۰ درهم برسد.**
+                        </p>
+                        <p class="text-gray-500 text-sm mt-3">
+                            این مبلغ، هزینه بقا نیست؛ **سرمایه‌گذاری روی تمرکز کامل من برای ساختن ارزش برای شماست.** این ساختار پلکانی، ریسک را برای هر دو طرف کاهش داده و از ایجاد تله مالی جلوگیری می‌کند.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phase 2 -->
+            <div class="timeline-item mb-12 pr-12 relative">
+                <div class="content-card rounded-xl p-6">
+                    <span class="text-xs font-bold uppercase text-blue-400">فاز دوم: رشد (ماه ۷ تا ۱۸)</span>
+                    <h3 class="text-2xl font-bold text-white mt-2 mb-3">حرکت به سمت سودآوری مشترک</h3>
+                    <p class="text-gray-400 mb-4">
+                        پس از اثبات ارزش و با درک عمیق از بازار، تمرکز بر روی مشارکت فعال در معاملات و توسعه کسب‌وکار خواهد بود. در این مرحله، ما از یک رابطه حقوق‌بگیر به یک مدل شراکتی واقعی حرکت می‌کنیم.
+                    </p>
+                     <div class="bg-gray-800 border border-gray-700 rounded-lg p-4">
+                        <h4 class="font-semibold text-white">ساختار همکاری در این فاز:</h4>
+                        <p class="text-blue-300 text-lg font-bold mt-2">حقوق پایه تثبیت‌شده + درصد مشخص و شفاف از سود</p>
+                        <p class="text-gray-500 text-sm mt-1">
+                           یک مدل شفاف و از پیش توافق‌شده که موفقیت من را مستقیماً به موفقیت شما گره می‌زند. این ساختار، انگیزه را برای رشد نمایی به حداکثر می‌رساند.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Phase 3 -->
+            <div class="timeline-item pr-12 relative">
+                <div class="content-card rounded-xl p-6">
+                    <span class="text-xs font-bold uppercase text-blue-400">فاز سوم: رهبری مشترک (۱۸ ماه به بعد)</span>
+                    <h3 class="text-2xl font-bold text-white mt-2 mb-3">تلفیق تجربه و نوآوری</h3>
+                    <p class="text-gray-400 mb-4">
+                        در این مرحله، هدف، ترکیب تجربه عمیق و ارزشمند شما در تجارت با توانایی من در استفاده از فناوری‌های نوین است. هوش مصنوعی در تجارت نفت و گاز به معنای ساخت عکس و فیلم نیست؛ بلکه به معنای **تحلیل سریع‌تر بازار، شناسایی فرصت‌های پنهان، مدیریت هوشمند ارتباطات و ارائه گزارش‌های دقیق برای تصمیم‌گیری‌های استراتژیک است.** ما با هم می‌توانیم یک سیستم کاری بسازیم که هم تجربه شما را ارج می‌نهد و هم از سرعت و دقت فناوری برای پیشی گرفتن از رقبا بهره می‌برد.
+                    </p>
+                     <div class="bg-gray-800 border border-gray-700 rounded-lg p-4">
+                        <h4 class="font-semibold text-white">چشم‌انداز بلندمدت:</h4>
+                        <p class="text-blue-300 text-lg font-bold mt-2">شراکت استراتژیک و مدیریت مشترک</p>
+                        <p class="text-gray-500 text-sm mt-1">
+                           این مسیری است که شما یک کارمند استخدام نمی‌کنید، بلکه یک شریک تجاری برای آینده پرورش می‌دهید. کسی که تجارت سنتی شما را به نسل بعدی کسب‌وکارها پیوند می‌زند.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Call to Action Section -->
+        <div class="mt-20 text-center">
+             <h2 class="text-3xl font-bold text-white mb-4">چه چیزی را از دست می‌دهید؟</h2>
+             <p class="max-w-3xl mx-auto text-gray-400 mb-8">
+                 فرصت ترکیب تجربه چندین ساله شما با انرژی، خلاقیت و تسلط بر فناوری‌های انقلابی نسل جدید. این یک پیشنهاد برای استخدام یک فرد نیست، بلکه فرصتی برای سرمایه‌گذاری روی یک مدل کسب‌وکار جدید و قدرتمندتر است.
+             </p>
+             <h3 class="text-2xl text-white mb-6">آماده گفتگو هستم</h3>
+             <div class="flex items-center justify-center space-x-6 space-x-reverse">
+                <a href="mailto:steve.nooshinfar@gmail.com" class="text-gray-300 hover:text-blue-400 transition-colors duration-300">
+                    <i class="fas fa-envelope text-3xl"></i>
+                    <p class="text-sm mt-1">ایمیل</p>
+                </a>
+                <a href="https://cal.com/steve-nooshinfar-stieve/quick-chat" target="_blank" class="text-gray-300 hover:text-blue-400 transition-colors duration-300">
+                    <i class="fas fa-calendar-alt text-3xl"></i>
+                    <p class="text-sm mt-1">رزرو جلسه</p>
+                </a>
+                <a href="https://wa.me/971562450103" target="_blank" class="text-gray-300 hover:text-blue-400 transition-colors duration-300">
+                    <i class="fab fa-whatsapp text-3xl"></i>
+                    <p class="text-sm mt-1">واتس‌اپ</p>
+                </a>
+             </div>
+        </div>
+
+    </div>
+
+    <script>
+        // JavaScript for Particle Animation
+        const canvas = document.getElementById('particle-canvas');
+        const ctx = canvas.getContext('2d');
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        let particlesArray;
+
+        class Particle {
+            constructor(x, y, directionX, directionY, size, color) {
+                this.x = x;
+                this.y = y;
+                this.directionX = directionX;
+                this.directionY = directionY;
+                this.size = size;
+                this.color = color;
+            }
+
+            draw() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2, false);
+                ctx.fillStyle = this.color;
+                ctx.fill();
+            }
+
+            update() {
+                if (this.x > canvas.width || this.x < 0) {
+                    this.directionX = -this.directionX;
+                }
+                if (this.y > canvas.height || this.y < 0) {
+                    this.directionY = -this.directionY;
+                }
+                this.x += this.directionX;
+                this.y += this.directionY;
+                this.draw();
+            }
+        }
+
+        function init() {
+            particlesArray = [];
+            let numberOfParticles = (canvas.height * canvas.width) / 7000;
+            for (let i = 0; i < numberOfParticles; i++) {
+                let size = (Math.random() * 1.5) + 0.5; // Smaller particles
+                let x = (Math.random() * ((innerWidth - size * 2) - (size * 2)) + size * 2);
+                let y = (Math.random() * ((innerHeight - size * 2) - (size * 2)) + size * 2);
+                let directionX = (Math.random() * 0.3) - 0.15;
+                let directionY = (Math.random() * 0.3) - 0.15;
+                let color = 'rgba(59, 130, 246, 0.6)';
+                particlesArray.push(new Particle(x, y, directionX, directionY, size, color));
+            }
+        }
+
+        function animate() {
+            requestAnimationFrame(animate);
+            ctx.clearRect(0, 0, innerWidth, innerHeight);
+
+            for (let i = 0; i < particlesArray.length; i++) {
+                particlesArray[i].update();
+            }
+            connect();
+        }
+
+        function connect() {
+            let opacityValue = 1;
+            for (let a = 0; a < particlesArray.length; a++) {
+                for (let b = a; b < particlesArray.length; b++) {
+                    let distance = ((particlesArray[a].x - particlesArray[b].x) * (particlesArray[a].x - particlesArray[b].x)) +
+                                 ((particlesArray[a].y - particlesArray[b].y) * (particlesArray[a].y - particlesArray[b].y));
+                    if (distance < (canvas.width / 9) * (canvas.height / 9)) {
+                        opacityValue = 1 - (distance / 20000);
+                        ctx.strokeStyle = `rgba(59, 130, 246, ${opacityValue})`;
+                        ctx.lineWidth = 0.5;
+                        ctx.beginPath();
+                        ctx.moveTo(particlesArray[a].x, particlesArray[a].y);
+                        ctx.lineTo(particlesArray[b].x, particlesArray[b].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+        }
+
+        window.addEventListener('resize', function() {
+            canvas.width = innerWidth;
+            canvas.height = innerHeight;
+            init();
+        });
+
+        init();
+        animate();
+    </script>
+
+</body>
+</html>
